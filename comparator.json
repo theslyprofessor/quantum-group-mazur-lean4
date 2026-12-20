@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GopalakrishnanVasseur.theorem1_O_a0_lower_bound",
+    "GopalakrishnanVasseur.theorem1_finite_q_sharpening",
+    "GopalakrishnanVasseur.theorem1_odd_odd_exact_boost",
+    "GopalakrishnanVasseur.theorem1_benchmark_factors",
+    "GopalakrishnanVasseur.theorem2_finite_size_strict_dominance",
+    "GopalakrishnanVasseur.theorem2_crystal_constant_sharpening"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 proof of exact Mazur-Suzuki sharpenings of Gopalakrishnan & Vasseur (arXiv:2610.20724)"
+  description: "Lean 4.36.0 + Mathlib formalization proving two complementary strict sharpenings of the static overlap and Mazur-Suzuki bounds of Gopalakrishnan & Vasseur (arXiv:2610.20724): (Theorem 1) uniform finite-q >= 1 all-L sharpening with exact rational odd-window Mazur boost ((q+1)^2/(q^2+1))^2 (324/169 at q=5, 4 at q=1), and (Theorem 2) crystal-limit (q=infinity) sector-resolved Mazur strict dominance for all L >= 2 and exact asymptotic constant C_sec = (sqrt(3) + (3/sqrt(2)) log(sqrt(3) + sqrt(2))) / pi > 3.27003 * (4 / pi^2)."
+  authors:
+    - "Nakul Tiruviluamala"
+  license: "MIT"
+  responsible_maintainers:
+    - "Nakul Tiruviluamala"
+
+classification:
+  arxiv:
+    - "cond-mat.stat-mech"
+    - "math-ph"
+    - "quant-ph"
+  msc2020:
+    - "82B23"
+    - "82C10"
+    - "05A10"
+
+sources:
+  - title: "Strict Certified Sharpenings of arXiv:2610.20724 (Exact Mazur-Suzuki Sharpenings)"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://doi.org/10.5281/zenodo.25461844"
+    type: "other"
+    location: "https://doi.org/10.5281/zenodo.25461844"
+    relationship: "formalizes"
+    author_endorsement: "authored"
+    note: "Author ORCID 0009-0006-0839-4667. Zenodo DOI 10.5281/zenodo.25461844. Formalizes Theorem 1 (finite-q U_q(sl_2) sharpening) and Theorem 2 (crystal-limit sector-resolved Mazur sharpening)."
+  - title: "Long-lived local coherences at high temperature from frozen domain walls"
+    authors:
+      - "Sarang Gopalakrishnan"
+      - "Romain Vasseur"
+    id: "https://arxiv.org/abs/2610.20724"
+    type: "arxiv"
+    location: "https://arxiv.org/abs/2610.20724"
+    relationship: "references"
+    note: "Target paper arXiv:2610.20724 whose SM Eq. (15) static overlap bound and Main Text Eq. (4) Mazur plateau bound are strictly sharpened by Theorems 1 and 2."
+
+status:
+  scope: "Proves GopalakrishnanVasseur.theorem1_O_a0_lower_bound, theorem1_finite_q_sharpening, theorem1_odd_odd_exact_boost, theorem1_benchmark_factors, theorem2_finite_size_strict_dominance, and theorem2_crystal_constant_sharpening in Solution.lean without importing Challenge.lean, using only [propext, Classical.choice, Quot.sound] and zero sorry."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "GopalakrishnanVasseur.theorem1_O_a0_lower_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem1_finite_q_sharpening"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem1_odd_odd_exact_boost"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem1_benchmark_factors"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem2_finite_size_strict_dominance"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem2_crystal_constant_sharpening"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+review:
+  status: "unreviewed"
+  notes: "Not independently peer-reviewed."
+
+automation:
+  methods:
+    - method: "agent"
+      prompting_notes: "AI agents assisted with Lean 4 tactic proof engineering, module-system conversion, and Palomar repository packaging. The author (ORCID 0009-0006-0839-4667) directed the mathematical proof strategy, reviewed all definitions and theorem statements against arXiv:2610.20724, and verified the final Lean 4 kernel build and axiom audit."
