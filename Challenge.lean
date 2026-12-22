@@ -188,7 +188,7 @@ public abbrev SpinConf (L : ℕ) := Fin L → Bool
 @[expose] public def sigmaPlus (L x : ℕ) : SpinConf L → SpinConf L → ℝ :=
   fun c' c =>
     if h : 1 ≤ x ∧ x ≤ L then
-      let i : Fin L := ⟨x - 1, by omega⟩
+      let i : Fin L := ⟨x - 1, Nat.lt_of_lt_of_le (Nat.sub_lt h.1 Nat.zero_lt_one) h.2⟩
       if c i = false ∧ c' = Function.update c i true then 1 else 0
     else 0
 
