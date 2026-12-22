@@ -41,7 +41,7 @@ sources:
     note: "Target paper arXiv:2610.20724 whose SM Eq. (15) static overlap bound and Main Text Eq. (4) Mazur plateau bound are strictly sharpened by Theorems 1 and 2."
 
 status:
-  scope: "Proves GopalakrishnanVasseur.theorem1_O_a0_lower_bound, theorem1_finite_q_sharpening, theorem1_odd_odd_exact_boost, theorem1_benchmark_factors, theorem2_finite_size_strict_dominance, and theorem2_crystal_constant_sharpening in Solution.lean without importing Challenge.lean, using only [propext, Classical.choice, Quot.sound] and zero sorry."
+  scope: "Proves GopalakrishnanVasseur.theorem1_O_a0_lower_bound, theorem1_finite_q_sharpening, theorem1_odd_odd_exact_boost, theorem1_benchmark_factors, theorem2_finite_size_strict_dominance, theorem2_crystal_constant_sharpening, theorem2_B_sec_eq_orthogonal_mazur_bound, and theorem2_crystal_asymptotic_scaling in Solution.lean without importing Challenge.lean, using only [propext, Classical.choice, Quot.sound] and zero sorry."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -90,6 +90,22 @@ status:
         - "Quot.sound"
       comparator_config: "comparator.json"
     - declaration: "GopalakrishnanVasseur.theorem2_crystal_constant_sharpening"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem2_B_sec_eq_orthogonal_mazur_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+    - declaration: "GopalakrishnanVasseur.theorem2_crystal_asymptotic_scaling"
       file: "Solution.lean"
       sorry_count: 0
       axioms:

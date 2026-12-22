@@ -7,7 +7,9 @@
     "GopalakrishnanVasseur.theorem1_odd_odd_exact_boost",
     "GopalakrishnanVasseur.theorem1_benchmark_factors",
     "GopalakrishnanVasseur.theorem2_finite_size_strict_dominance",
-    "GopalakrishnanVasseur.theorem2_crystal_constant_sharpening"
+    "GopalakrishnanVasseur.theorem2_crystal_constant_sharpening",
+    "GopalakrishnanVasseur.theorem2_B_sec_eq_orthogonal_mazur_bound",
+    "GopalakrishnanVasseur.theorem2_crystal_asymptotic_scaling"
   ],
   "definition_names": [],
   "permitted_axioms": [
